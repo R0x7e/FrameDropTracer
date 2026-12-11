@@ -39,6 +39,20 @@
    python analyze.py "bin\logs\<时间戳>"
    ```
 
+### 常用命令示例
+
+| 场景 | 命令 |
+| :--- | :--- |
+| 采集 60 秒（最小复现） | `.\bin\FrameDropTracer.exe --duration 60 --interval 500 --top 12` |
+| 采集 60 分钟（长时间挂机复现） | `.\bin\FrameDropTracer.exe --duration 3600 --interval 500 --top 12` |
+| 一直采集，直到按 `F12` / `Ctrl+C` 手动停止 | `.\bin\FrameDropTracer.exe --duration 0 --interval 500 --top 20` |
+| 使用自定义配置文件 | `.\bin\FrameDropTracer.exe --config config.ini` |
+| 降低开销：关闭文件 IO 热点，只保留帧时间与进程指标 | `.\bin\FrameDropTracer.exe --duration 600 --no-fileio --top 20` |
+| 只关注指定进程 | `.\bin\FrameDropTracer.exe --duration 1800 --focus "game.exe;ace.exe"` |
+
+> `--duration 0` 与不传 `--duration` 都表示持续运行；`--interval` 单位为毫秒，`--top` 为记录的进程数。
+> 长时采集建议优先用 `F8` 打点标记问题时刻，避免事后在大量数据中盲找。
+
 > 默认输出位于**可执行文件同级的 `logs/`**，即 `bin/logs/<时间戳>/`。该目录已加入 `.gitignore`，不会进入版本库。
 
 ---
