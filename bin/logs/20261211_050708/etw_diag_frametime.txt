@@ -1,2 +1,0 @@
-[DxgKrnl] id=172 ver=0 task=6 opcode=0 taskName=PresentHistory opcodeName=Info  props=hAdapter,Token,Model,TokenSize,TokenData -> headerPid=0 pidProp=none
-[DxgKrnl] 逐事件统计: id=172 ver=0 seen=412 submit=0 present=412 pid_dropped=346; id=184 ver=1 seen=113 submit=0 present=113 pid_dropped=0; | token_matched=0 token_unmatched=66

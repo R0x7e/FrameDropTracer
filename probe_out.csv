@@ -1,3 +1,0 @@
-﻿elapsed_ms,wallclock,pid,process_name,file_path,read_bytes,write_bytes,event_count
-0,2019-04-17 18:40:00.000,4242,"",C:\Games\demo\pak01.pak,4096,8192,2
-5000,2019-04-17 18:40:05.000,4242,"",C:\Games\demo\pak01.pak,65536,0,1

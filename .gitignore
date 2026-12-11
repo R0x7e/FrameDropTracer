@@ -1,0 +1,7 @@
+# 采集日志：体积大且包含现场数据，仅本地保留
+bin/logs/
+logs/
+
+# 合成探针的临时输出
+/ft_probe.csv
+/probe_out.csv

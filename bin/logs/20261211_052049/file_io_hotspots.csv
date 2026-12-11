@@ -1,7 +1,0 @@
-﻿elapsed_ms,wallclock,pid,process_name,file_path,read_bytes,write_bytes,event_count
-5541,2026-12-11 05:20:54.952,19280,WorkBuddy-app.exe,C:\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json.tmp,0,58,2
-10770,2026-12-11 05:21:00.181,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json.tmp,0,35021,9
-10770,2026-12-11 05:21:00.181,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json,0,28672,1
-10770,2026-12-11 05:21:00.181,4,System,C:\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json,0,4096,1
-41958,2026-12-11 05:21:31.369,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json.tmp,0,41370,11
-41958,2026-12-11 05:21:31.369,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json,0,28672,1

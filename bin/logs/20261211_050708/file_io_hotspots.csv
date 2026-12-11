@@ -1,7 +1,0 @@
-﻿elapsed_ms,wallclock,pid,process_name,file_path,read_bytes,write_bytes,event_count
-10726,2026-12-11 05:07:19.225,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json.tmp,0,41370,11
-10726,2026-12-11 05:07:19.225,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json,0,28672,1
-21132,2026-12-11 05:07:29.631,24288,steam.exe,D:\Program Files (x86)\steam\userdata\1217998127\config\localconfig.vdf.async24288.tmp,0,114287,2
-26337,2026-12-11 05:07:34.835,15720,wps.exe,C:\Users\admin\AppData\Roaming\kingsoft\office6\kccsdkbak\bak\mdbx.dat,0,217088,3
-41940,2026-12-11 05:07:50.439,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json.tmp,0,35021,9
-41940,2026-12-11 05:07:50.439,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json,0,28672,1

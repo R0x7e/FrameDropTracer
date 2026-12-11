@@ -1,1 +1,0 @@
-[DxgKrnl] id=172 ver=0 task=6 opcode=0 taskName=PresentHistory opcodeName=Info  props=hAdapter,Token,Model,TokenSize,TokenData -> headerPid=0 pidProp=none
