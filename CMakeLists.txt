@@ -12,6 +12,8 @@ endif()
 add_executable(FrameDropTracer
     src/main.cpp
     src/util.h
+    src/elevation_util.h
+    src/elevation_util.cpp
     src/config.h
     src/writer.h
     src/writer.cpp
@@ -64,4 +66,33 @@ if(MINGW)
     target_link_options(FrameDropTracer PRIVATE -static)
 elseif(MSVC)
     target_compile_options(FrameDropTracer PRIVATE /W3 /O2 /utf-8)
+endif()
+
+# 免管理员合成探针
+add_executable(elevation_probe tests/elevation_probe.cpp src/elevation_util.cpp)
+target_include_directories(elevation_probe PRIVATE src)
+target_compile_definitions(elevation_probe PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+target_link_libraries(elevation_probe PRIVATE advapi32)
+
+add_executable(file_io_probe tests/file_io_probe.cpp src/file_io_collector.cpp src/writer.cpp)
+target_include_directories(file_io_probe PRIVATE src)
+target_compile_definitions(file_io_probe PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+target_link_libraries(file_io_probe PRIVATE advapi32 tdh)
+
+add_executable(frame_time_probe tests/frame_time_probe.cpp src/frame_time.cpp src/writer.cpp)
+target_include_directories(frame_time_probe PRIVATE src)
+target_compile_definitions(frame_time_probe PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+target_link_libraries(frame_time_probe PRIVATE advapi32 tdh)
+
+if(MINGW)
+    target_compile_options(elevation_probe PRIVATE -Wall -Wextra -O2)
+    target_compile_options(file_io_probe PRIVATE -Wall -Wextra -O2)
+    target_compile_options(frame_time_probe PRIVATE -Wall -Wextra -O2)
+    target_link_options(elevation_probe PRIVATE -static)
+    target_link_options(file_io_probe PRIVATE -static)
+    target_link_options(frame_time_probe PRIVATE -static)
+elseif(MSVC)
+    target_compile_options(elevation_probe PRIVATE /W3 /O2 /utf-8)
+    target_compile_options(file_io_probe PRIVATE /W3 /O2 /utf-8)
+    target_compile_options(frame_time_probe PRIVATE /W3 /O2 /utf-8)
 endif()

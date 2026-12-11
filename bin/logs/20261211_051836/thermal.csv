@@ -1,0 +1,3 @@
+﻿elapsed_ms,wallclock,cpu_perf_pct,cpu_temp_c,gpu_vram_dedicated_mb,gpu_vram_shared_mb,gpu_vram_committed_mb,gpu_temp_c,gpu_clock_mhz
+2736,2026-12-11 05:18:39.024,165.7,"",1199,173,0,42,446
+4935,2026-12-11 05:18:41.223,167.7,"",1223,175,0,42,387

@@ -12,7 +12,7 @@
 
 # =============================================================================
 # Project: FrameDropTracer
-# Configurations: Release
+# Configurations: 
 # =============================================================================
 
 #############################################
@@ -20,11 +20,6 @@
 
 ninja_required_version = 1.5
 
-
-#############################################
-# Set configuration variable for custom commands.
-
-CONFIGURATION = Release
 # =============================================================================
 # Include auxiliary files.
 
@@ -49,109 +44,118 @@ cmake_ninja_workdir = D$:/project/FrameDropTracer/build/
 
 build cmake_object_order_depends_target_FrameDropTracer: phony || .
 
-build CMakeFiles/FrameDropTracer.dir/src/main.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/main.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/main.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/main.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\main.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/writer.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/writer.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/elevation_util.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/elevation_util.cpp || cmake_object_order_depends_target_FrameDropTracer
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\elevation_util.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
+  OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
+  TARGET_PDB = FrameDropTracer.pdb
+
+build CMakeFiles/FrameDropTracer.dir/src/writer.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/writer.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\writer.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/system_info.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/system_info.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/system_info.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/system_info.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\system_info.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/system_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/system_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/system_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/system_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\system_metrics.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/process_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/process_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/process_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/process_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\process_metrics.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/etw_session.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/etw_session.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/etw_session.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/etw_session.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\etw_session.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/event_collector.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/event_collector.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/event_collector.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/event_collector.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\event_collector.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/frame_time.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/frame_time.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/frame_time.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/frame_time.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\frame_time.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/file_io_collector.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/file_io_collector.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/file_io_collector.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/file_io_collector.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\file_io_collector.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/thermal_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/thermal_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/thermal_metrics.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/thermal_metrics.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\thermal_metrics.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/window_focus.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/window_focus.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/window_focus.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/window_focus.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\window_focus.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
   TARGET_PDB = FrameDropTracer.pdb
 
-build CMakeFiles/FrameDropTracer.dir/src/marker.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_Release D$:/project/FrameDropTracer/src/marker.cpp || cmake_object_order_depends_target_FrameDropTracer
+build CMakeFiles/FrameDropTracer.dir/src/marker.cpp.obj: CXX_COMPILER__FrameDropTracer_unscanned_ D$:/project/FrameDropTracer/src/marker.cpp || cmake_object_order_depends_target_FrameDropTracer
   DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
   DEP_FILE = CMakeFiles\FrameDropTracer.dir\src\marker.cpp.obj.d
-  FLAGS = -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O2
+  FLAGS = -std=c++17 -Wall -Wextra -O2
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
   OBJECT_FILE_DIR = CMakeFiles\FrameDropTracer.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\FrameDropTracer.dir\
@@ -165,8 +169,7 @@ build CMakeFiles/FrameDropTracer.dir/src/marker.cpp.obj: CXX_COMPILER__FrameDrop
 #############################################
 # Link the executable FrameDropTracer.exe
 
-build FrameDropTracer.exe: CXX_EXECUTABLE_LINKER__FrameDropTracer_Release CMakeFiles/FrameDropTracer.dir/src/main.cpp.obj CMakeFiles/FrameDropTracer.dir/src/writer.cpp.obj CMakeFiles/FrameDropTracer.dir/src/system_info.cpp.obj CMakeFiles/FrameDropTracer.dir/src/system_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/process_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/etw_session.cpp.obj CMakeFiles/FrameDropTracer.dir/src/event_collector.cpp.obj CMakeFiles/FrameDropTracer.dir/src/frame_time.cpp.obj CMakeFiles/FrameDropTracer.dir/src/file_io_collector.cpp.obj CMakeFiles/FrameDropTracer.dir/src/thermal_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/window_focus.cpp.obj CMakeFiles/FrameDropTracer.dir/src/marker.cpp.obj
-  FLAGS = -O3 -DNDEBUG
+build FrameDropTracer.exe: CXX_EXECUTABLE_LINKER__FrameDropTracer_ CMakeFiles/FrameDropTracer.dir/src/main.cpp.obj CMakeFiles/FrameDropTracer.dir/src/elevation_util.cpp.obj CMakeFiles/FrameDropTracer.dir/src/writer.cpp.obj CMakeFiles/FrameDropTracer.dir/src/system_info.cpp.obj CMakeFiles/FrameDropTracer.dir/src/system_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/process_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/etw_session.cpp.obj CMakeFiles/FrameDropTracer.dir/src/event_collector.cpp.obj CMakeFiles/FrameDropTracer.dir/src/frame_time.cpp.obj CMakeFiles/FrameDropTracer.dir/src/file_io_collector.cpp.obj CMakeFiles/FrameDropTracer.dir/src/thermal_metrics.cpp.obj CMakeFiles/FrameDropTracer.dir/src/window_focus.cpp.obj CMakeFiles/FrameDropTracer.dir/src/marker.cpp.obj
   LINK_FLAGS = -static
   LINK_LIBRARIES = -ladvapi32  -lpdh  -lpsapi  -lole32  -loleaut32  -lwbemuuid  -luser32  -lwinmm  -ltdh  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\FrameDropTracer.dir
@@ -176,6 +179,170 @@ build FrameDropTracer.exe: CXX_EXECUTABLE_LINKER__FrameDropTracer_Release CMakeF
   TARGET_FILE = FrameDropTracer.exe
   TARGET_IMPLIB = libFrameDropTracer.dll.a
   TARGET_PDB = FrameDropTracer.pdb
+
+# =============================================================================
+# Object build statements for EXECUTABLE target elevation_probe
+
+
+#############################################
+# Order-only phony target for elevation_probe
+
+build cmake_object_order_depends_target_elevation_probe: phony || .
+
+build CMakeFiles/elevation_probe.dir/tests/elevation_probe.cpp.obj: CXX_COMPILER__elevation_probe_unscanned_ D$:/project/FrameDropTracer/tests/elevation_probe.cpp || cmake_object_order_depends_target_elevation_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\elevation_probe.dir\tests\elevation_probe.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\elevation_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\elevation_probe.dir\tests
+  TARGET_COMPILE_PDB = CMakeFiles\elevation_probe.dir\
+  TARGET_PDB = elevation_probe.pdb
+
+build CMakeFiles/elevation_probe.dir/src/elevation_util.cpp.obj: CXX_COMPILER__elevation_probe_unscanned_ D$:/project/FrameDropTracer/src/elevation_util.cpp || cmake_object_order_depends_target_elevation_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\elevation_probe.dir\src\elevation_util.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\elevation_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\elevation_probe.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\elevation_probe.dir\
+  TARGET_PDB = elevation_probe.pdb
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target elevation_probe
+
+
+#############################################
+# Link the executable elevation_probe.exe
+
+build elevation_probe.exe: CXX_EXECUTABLE_LINKER__elevation_probe_ CMakeFiles/elevation_probe.dir/tests/elevation_probe.cpp.obj CMakeFiles/elevation_probe.dir/src/elevation_util.cpp.obj
+  LINK_FLAGS = -static
+  LINK_LIBRARIES = -ladvapi32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\elevation_probe.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\elevation_probe.dir\
+  TARGET_FILE = elevation_probe.exe
+  TARGET_IMPLIB = libelevation_probe.dll.a
+  TARGET_PDB = elevation_probe.pdb
+
+# =============================================================================
+# Object build statements for EXECUTABLE target file_io_probe
+
+
+#############################################
+# Order-only phony target for file_io_probe
+
+build cmake_object_order_depends_target_file_io_probe: phony || .
+
+build CMakeFiles/file_io_probe.dir/tests/file_io_probe.cpp.obj: CXX_COMPILER__file_io_probe_unscanned_ D$:/project/FrameDropTracer/tests/file_io_probe.cpp || cmake_object_order_depends_target_file_io_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\file_io_probe.dir\tests\file_io_probe.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\file_io_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\file_io_probe.dir\tests
+  TARGET_COMPILE_PDB = CMakeFiles\file_io_probe.dir\
+  TARGET_PDB = file_io_probe.pdb
+
+build CMakeFiles/file_io_probe.dir/src/file_io_collector.cpp.obj: CXX_COMPILER__file_io_probe_unscanned_ D$:/project/FrameDropTracer/src/file_io_collector.cpp || cmake_object_order_depends_target_file_io_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\file_io_probe.dir\src\file_io_collector.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\file_io_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\file_io_probe.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\file_io_probe.dir\
+  TARGET_PDB = file_io_probe.pdb
+
+build CMakeFiles/file_io_probe.dir/src/writer.cpp.obj: CXX_COMPILER__file_io_probe_unscanned_ D$:/project/FrameDropTracer/src/writer.cpp || cmake_object_order_depends_target_file_io_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\file_io_probe.dir\src\writer.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\file_io_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\file_io_probe.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\file_io_probe.dir\
+  TARGET_PDB = file_io_probe.pdb
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target file_io_probe
+
+
+#############################################
+# Link the executable file_io_probe.exe
+
+build file_io_probe.exe: CXX_EXECUTABLE_LINKER__file_io_probe_ CMakeFiles/file_io_probe.dir/tests/file_io_probe.cpp.obj CMakeFiles/file_io_probe.dir/src/file_io_collector.cpp.obj CMakeFiles/file_io_probe.dir/src/writer.cpp.obj
+  LINK_FLAGS = -static
+  LINK_LIBRARIES = -ladvapi32  -ltdh  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\file_io_probe.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\file_io_probe.dir\
+  TARGET_FILE = file_io_probe.exe
+  TARGET_IMPLIB = libfile_io_probe.dll.a
+  TARGET_PDB = file_io_probe.pdb
+
+# =============================================================================
+# Object build statements for EXECUTABLE target frame_time_probe
+
+
+#############################################
+# Order-only phony target for frame_time_probe
+
+build cmake_object_order_depends_target_frame_time_probe: phony || .
+
+build CMakeFiles/frame_time_probe.dir/tests/frame_time_probe.cpp.obj: CXX_COMPILER__frame_time_probe_unscanned_ D$:/project/FrameDropTracer/tests/frame_time_probe.cpp || cmake_object_order_depends_target_frame_time_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\frame_time_probe.dir\tests\frame_time_probe.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\frame_time_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\frame_time_probe.dir\tests
+  TARGET_COMPILE_PDB = CMakeFiles\frame_time_probe.dir\
+  TARGET_PDB = frame_time_probe.pdb
+
+build CMakeFiles/frame_time_probe.dir/src/frame_time.cpp.obj: CXX_COMPILER__frame_time_probe_unscanned_ D$:/project/FrameDropTracer/src/frame_time.cpp || cmake_object_order_depends_target_frame_time_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\frame_time_probe.dir\src\frame_time.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\frame_time_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\frame_time_probe.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\frame_time_probe.dir\
+  TARGET_PDB = frame_time_probe.pdb
+
+build CMakeFiles/frame_time_probe.dir/src/writer.cpp.obj: CXX_COMPILER__frame_time_probe_unscanned_ D$:/project/FrameDropTracer/src/writer.cpp || cmake_object_order_depends_target_frame_time_probe
+  DEFINES = -DNOMINMAX -DUNICODE -DWIN32_LEAN_AND_MEAN -D_UNICODE
+  DEP_FILE = CMakeFiles\frame_time_probe.dir\src\writer.cpp.obj.d
+  FLAGS = -std=c++17 -Wall -Wextra -O2
+  INCLUDES = -ID:/project/FrameDropTracer/src
+  OBJECT_DIR = CMakeFiles\frame_time_probe.dir
+  OBJECT_FILE_DIR = CMakeFiles\frame_time_probe.dir\src
+  TARGET_COMPILE_PDB = CMakeFiles\frame_time_probe.dir\
+  TARGET_PDB = frame_time_probe.pdb
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target frame_time_probe
+
+
+#############################################
+# Link the executable frame_time_probe.exe
+
+build frame_time_probe.exe: CXX_EXECUTABLE_LINKER__frame_time_probe_ CMakeFiles/frame_time_probe.dir/tests/frame_time_probe.cpp.obj CMakeFiles/frame_time_probe.dir/src/frame_time.cpp.obj CMakeFiles/frame_time_probe.dir/src/writer.cpp.obj
+  LINK_FLAGS = -static
+  LINK_LIBRARIES = -ladvapi32  -ltdh  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\frame_time_probe.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\frame_time_probe.dir\
+  TARGET_FILE = frame_time_probe.exe
+  TARGET_IMPLIB = libframe_time_probe.dll.a
+  TARGET_PDB = frame_time_probe.pdb
 
 
 #############################################
@@ -206,6 +373,12 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build FrameDropTracer: phony FrameDropTracer.exe
 
+build elevation_probe: phony elevation_probe.exe
+
+build file_io_probe: phony file_io_probe.exe
+
+build frame_time_probe: phony frame_time_probe.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -214,7 +387,7 @@ build FrameDropTracer: phony FrameDropTracer.exe
 #############################################
 # Folder: D:/project/FrameDropTracer/build
 
-build all: phony FrameDropTracer.exe
+build all: phony FrameDropTracer.exe elevation_probe.exe file_io_probe.exe frame_time_probe.exe
 
 # =============================================================================
 # Built-in targets
@@ -223,14 +396,14 @@ build all: phony FrameDropTracer.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | CMakeCache.txt CMakeFiles/3.30.5/CMakeCXXCompiler.cmake CMakeFiles/3.30.5/CMakeRCCompiler.cmake CMakeFiles/3.30.5/CMakeSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeNinjaFindMake.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake D$:/project/FrameDropTracer/CMakeLists.txt
+build build.ninja: RERUN_CMAKE | CMakeCache.txt CMakeFiles/3.30.5/CMakeCXXCompiler.cmake CMakeFiles/3.30.5/CMakeRCCompiler.cmake CMakeFiles/3.30.5/CMakeSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake D$:/project/FrameDropTracer/CMakeLists.txt
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build CMakeCache.txt CMakeFiles/3.30.5/CMakeCXXCompiler.cmake CMakeFiles/3.30.5/CMakeRCCompiler.cmake CMakeFiles/3.30.5/CMakeSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeNinjaFindMake.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake D$:/project/FrameDropTracer/CMakeLists.txt: phony
+build CMakeCache.txt CMakeFiles/3.30.5/CMakeCXXCompiler.cmake CMakeFiles/3.30.5/CMakeRCCompiler.cmake CMakeFiles/3.30.5/CMakeSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows.cmake D$:/env/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake D$:/project/FrameDropTracer/CMakeLists.txt: phony
 
 
 #############################################

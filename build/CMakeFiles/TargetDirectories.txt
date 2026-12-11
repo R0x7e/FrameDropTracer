@@ -1,3 +1,6 @@
 D:/project/FrameDropTracer/build/CMakeFiles/FrameDropTracer.dir
+D:/project/FrameDropTracer/build/CMakeFiles/elevation_probe.dir
+D:/project/FrameDropTracer/build/CMakeFiles/file_io_probe.dir
+D:/project/FrameDropTracer/build/CMakeFiles/frame_time_probe.dir
 D:/project/FrameDropTracer/build/CMakeFiles/edit_cache.dir
 D:/project/FrameDropTracer/build/CMakeFiles/rebuild_cache.dir

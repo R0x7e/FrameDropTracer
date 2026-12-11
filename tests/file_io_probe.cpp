@@ -1,7 +1,6 @@
 // file_io_probe.cpp - 用合成 EVENT_RECORD 验证 Kernel-File 事件解析（无需管理员权限）
 //
-// Build: g++ -std=c++17 -Isrc tests/file_io_probe.cpp src/file_io_collector.cpp src/writer.cpp \
-//            -o probe.exe -ltdh -ladvapi32
+// Build: g++ -std=c++17 -Isrc tests/file_io_probe.cpp src/file_io_collector.cpp src/writer.cpp -o probe.exe -ltdh -ladvapi32
 //
 // 依据 provider 清单构造与实际布局一致的事件数据：
 //   id=10 NameCreate: FileKey(ptr) + FileName(unicode string)

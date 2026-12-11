@@ -22,7 +22,7 @@ CMAKE_AR:FILEPATH=D:/env/Qt/Tools/mingw1310_64/bin/ar.exe
 
 //Choose the type of build, options are: None Debug Release RelWithDebInfo
 // MinSizeRel ...
-CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_BUILD_TYPE:STRING=
 
 //CXX compiler
 CMAKE_CXX_COMPILER:STRING=D:/env/Qt/Tools/mingw1310_64/bin/g++.exe
@@ -52,9 +52,6 @@ CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
 
 //Libraries linked by default with all C++ applications.
 CMAKE_CXX_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-
-//No help, variable specified on the command line.
-CMAKE_C_COMPILER:UNINITIALIZED=gcc
 
 //Path to a program.
 CMAKE_DLLTOOL:FILEPATH=D:/env/Qt/Tools/mingw1310_64/bin/dlltool.exe
@@ -89,8 +86,8 @@ CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/FrameDropTracer
 //Path to a program.
 CMAKE_LINKER:FILEPATH=D:/env/Qt/Tools/mingw1310_64/bin/ld.exe
 
-//Program used to build from build.ninja files.
-CMAKE_MAKE_PROGRAM:FILEPATH=D:/env/Qt/Tools/Ninja/ninja.exe
+//No help, variable specified on the command line.
+CMAKE_MAKE_PROGRAM:UNINITIALIZED=D:/env/Qt/Tools/Ninja/ninja.exe
 
 //Flags used by the linker during the creation of modules during
 // all build types.
@@ -134,7 +131,7 @@ CMAKE_PROJECT_NAME:STATIC=FrameDropTracer
 CMAKE_RANLIB:FILEPATH=D:/env/Qt/Tools/mingw1310_64/bin/ranlib.exe
 
 //RC compiler
-CMAKE_RC_COMPILER:FILEPATH=D:/env/Qt/Tools/mingw1310_64/bin/windres.exe
+CMAKE_RC_COMPILER:FILEPATH=windres
 
 //Flags for Windows Resource Compiler during all build types.
 CMAKE_RC_FLAGS:STRING=
@@ -296,8 +293,6 @@ CMAKE_GENERATOR_TOOLSET:INTERNAL=
 CMAKE_HOME_DIRECTORY:INTERNAL=D:/project/FrameDropTracer
 //ADVANCED property for variable: CMAKE_LINKER
 CMAKE_LINKER-ADVANCED:INTERNAL=1
-//ADVANCED property for variable: CMAKE_MAKE_PROGRAM
-CMAKE_MAKE_PROGRAM-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS
 CMAKE_MODULE_LINKER_FLAGS-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS_DEBUG

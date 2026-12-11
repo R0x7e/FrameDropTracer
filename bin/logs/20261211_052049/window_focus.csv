@@ -1,0 +1,58 @@
+﻿elapsed_ms,wallclock,fg_pid,fg_process,fg_title,fullscreen,dwm_composed,screen_width,screen_height,refresh_rate
+1397,2026-12-11 05:20:50.808,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+2440,2026-12-11 05:20:51.852,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+3481,2026-12-11 05:20:52.892,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+4522,2026-12-11 05:20:53.934,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+5557,2026-12-11 05:20:54.969,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+6631,2026-12-11 05:20:56.042,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+7673,2026-12-11 05:20:57.085,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+8716,2026-12-11 05:20:58.127,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+9752,2026-12-11 05:20:59.164,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+10792,2026-12-11 05:21:00.203,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+11834,2026-12-11 05:21:01.246,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+12874,2026-12-11 05:21:02.285,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+13909,2026-12-11 05:21:03.321,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+14951,2026-12-11 05:21:04.363,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+15989,2026-12-11 05:21:05.400,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+17033,2026-12-11 05:21:06.444,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+18070,2026-12-11 05:21:07.481,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+19117,2026-12-11 05:21:08.528,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+20152,2026-12-11 05:21:09.564,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+21193,2026-12-11 05:21:10.605,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+22230,2026-12-11 05:21:11.641,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+23270,2026-12-11 05:21:12.681,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+24308,2026-12-11 05:21:13.720,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+25349,2026-12-11 05:21:14.761,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+26386,2026-12-11 05:21:15.797,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+27437,2026-12-11 05:21:16.849,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+28474,2026-12-11 05:21:17.886,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+29518,2026-12-11 05:21:18.930,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+30557,2026-12-11 05:21:19.968,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+31598,2026-12-11 05:21:21.009,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+32635,2026-12-11 05:21:22.046,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+33674,2026-12-11 05:21:23.085,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+34711,2026-12-11 05:21:24.123,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+35751,2026-12-11 05:21:25.163,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+36787,2026-12-11 05:21:26.198,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+37827,2026-12-11 05:21:27.239,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+38865,2026-12-11 05:21:28.277,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+39904,2026-12-11 05:21:29.316,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+40941,2026-12-11 05:21:30.352,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+41985,2026-12-11 05:21:31.397,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+43022,2026-12-11 05:21:32.433,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+44064,2026-12-11 05:21:33.475,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+45100,2026-12-11 05:21:34.511,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+46139,2026-12-11 05:21:35.550,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+47175,2026-12-11 05:21:36.586,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+48224,2026-12-11 05:21:37.635,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+49257,2026-12-11 05:21:38.669,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+50297,2026-12-11 05:21:39.709,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+51336,2026-12-11 05:21:40.747,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+52376,2026-12-11 05:21:41.787,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+53413,2026-12-11 05:21:42.824,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+54453,2026-12-11 05:21:43.864,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+55488,2026-12-11 05:21:44.899,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+56530,2026-12-11 05:21:45.941,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+57567,2026-12-11 05:21:46.979,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+58608,2026-12-11 05:21:48.019,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+59646,2026-12-11 05:21:49.057,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144

@@ -26,6 +26,7 @@ bool EtwSession::start(const std::wstring& sessionName,
                        std::string& err) {
     err.clear();
     warnings_.clear();
+    last_error_.clear();
     if (running_.load()) return true;
 
     name_ = sessionName;
@@ -35,7 +36,11 @@ bool EtwSession::start(const std::wstring& sessionName,
     size_t nameBytes = (sessionName.size() + 1) * sizeof(wchar_t);
     propsBufSize_ = sizeof(EVENT_TRACE_PROPERTIES) + nameBytes + 64;
     propsBuf_ = static_cast<BYTE*>(std::calloc(1, propsBufSize_));
-    if (!propsBuf_) { err = "内存分配失败"; return false; }
+    if (!propsBuf_) {
+        last_error_ = "EVENT_TRACE_PROPERTIES 内存分配失败";
+        err = last_error_;
+        return false;
+    }
 
     auto* props = reinterpret_cast<EVENT_TRACE_PROPERTIES*>(propsBuf_);
     props->Wnode.BufferSize = static_cast<ULONG>(propsBufSize_);
@@ -53,7 +58,8 @@ bool EtwSession::start(const std::wstring& sessionName,
 
     ULONG status = StartTraceW(&sessionHandle_, name_.c_str(), props);
     if (status != ERROR_SUCCESS) {
-        err = "StartTrace 失败 (error " + std::to_string(status) + ")，请以管理员身份运行";
+        last_error_ = "StartTrace 失败 (error " + std::to_string(status) + ")";
+        err = last_error_;
         std::free(propsBuf_);
         propsBuf_ = nullptr;
         return false;
@@ -77,8 +83,9 @@ bool EtwSession::start(const std::wstring& sessionName,
 
     traceHandle_ = OpenTraceW(&lf);
     if (traceHandle_ == INVALID_PROCESSTRACE_HANDLE) {
-        ULONG e = GetLastError();
-        err += "OpenTrace 失败 (error " + std::to_string(e) + ")";
+        DWORD e = GetLastError();
+        last_error_ = "OpenTrace 失败 (Win32 error " + std::to_string(e) + ")";
+        err = last_error_;
         ControlTraceW(sessionHandle_, name_.c_str(), props, EVENT_TRACE_CONTROL_STOP);
         std::free(propsBuf_);
         propsBuf_ = nullptr;
@@ -101,9 +108,11 @@ bool EtwSession::start(const std::wstring& sessionName,
     running_.store(true);
     thread_ = CreateThread(nullptr, 0, &EtwSession::threadProc, this, 0, nullptr);
     if (!thread_) {
+        DWORD e = GetLastError();
         accepting_.store(false);
         running_.store(false);
-        err += "消费线程创建失败";
+        last_error_ = "消费线程创建失败 (Win32 error " + std::to_string(e) + ")";
+        err = last_error_;
         ControlTraceW(sessionHandle_, name_.c_str(), props, EVENT_TRACE_CONTROL_STOP);
         sessionHandle_ = 0;
         std::free(propsBuf_);

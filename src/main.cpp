@@ -12,6 +12,7 @@
 #include <algorithm>
 
 #include "util.h"
+#include "elevation_util.h"
 #include "config.h"
 #include "writer.h"
 #include "system_info.h"
@@ -123,21 +124,6 @@ std::string wallclockCompact(uint64_t ft) {
     return std::string(buf);
 }
 
-bool isAdmin() {
-    HANDLE token = nullptr;
-    if (!OpenProcessToken(GetCurrentProcess(), TOKEN_QUERY, &token)) return false;
-    BOOL isMember = FALSE;
-    SID_IDENTIFIER_AUTHORITY ntAuth = SECURITY_NT_AUTHORITY;
-    PSID adminSid = nullptr;
-    if (AllocateAndInitializeSid(&ntAuth, 2, SECURITY_BUILTIN_DOMAIN_RID,
-                                 DOMAIN_ALIAS_RID_ADMINS, 0, 0, 0, 0, 0, 0, &adminSid)) {
-        CheckTokenMembership(token, adminSid, &isMember);
-        FreeSid(adminSid);
-    }
-    CloseHandle(token);
-    return isMember != FALSE;
-}
-
 void writeConfigSnapshot(const Config& cfg, const std::string& path) {
     std::string j;
     j += "{\n";
@@ -238,7 +224,7 @@ void printUsage() {
         "说明: 命令行参数优先于配置文件；未指定的项沿用配置文件或默认值。\n"
         "      进程数 0 视为使用默认值 40。\n\n"
         "热键: F8 打点(记录当前卡顿时刻)，F12 正常退出（可在配置中修改）\n"
-        "提示: 建议以管理员身份运行（ETW 采集需要）。\n");
+        "提示: 建议以提升权限（管理员身份）运行，ETW 采集需要。\n");
 }
 
 } // namespace
@@ -324,12 +310,11 @@ int main(int argc, char** argv) {
     if (cfg.frame_stutter_ms < 10) cfg.frame_stutter_ms = 10;
     if (cfg.frame_stutter_ratio < 1.0) cfg.frame_stutter_ratio = 1.0;
 
+    const ElevationState elevation = queryElevationState();
+
     std::printf("FrameDropTracer 启动\n");
     std::printf("  采样间隔: %u ms | 进程数: %u | 时长: %u s\n",
                 cfg.sample_interval_ms, cfg.top_n_processes, cfg.duration_seconds);
-    if (!isAdmin()) {
-        std::printf("[warn] 未以管理员运行，ETW 采集可能失败；建议右键以管理员身份运行。\n");
-    }
 
     timeBeginPeriod(1);
 
@@ -450,9 +435,17 @@ int main(int argc, char** argv) {
             if (cfg.enable_file_io_hotspot) fileIoCollector.onEvent(rec);
         });
 
-        if (!etw.start(L"FrameDropTracerSession", providers, err)) {
-            std::printf("[warn] ETW 会话启动失败: %s\n", err.c_str());
-        } else {
+        const bool etwStarted = etw.start(L"FrameDropTracerSession", providers, err);
+        const PermissionMessage permMsg = etwPermissionMessage(
+            etwStarted, elevation, etw.lastError());
+
+        if (permMsg.level == PermissionMessageLevel::Warn) {
+            std::printf("[warn] %s\n", permMsg.text.c_str());
+        } else if (permMsg.level == PermissionMessageLevel::Info) {
+            std::printf("[info] %s\n", permMsg.text.c_str());
+        }
+
+        if (etwStarted) {
             if (!etw.warnings().empty()) {
                 std::printf("[warn] %s\n", etw.warnings().c_str());
             }

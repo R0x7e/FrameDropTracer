@@ -52,7 +52,7 @@ cmake --build build
 
 ### 方式二：手动运行
 
-1. **以管理员身份**运行（ETW 采集需要管理员权限）：
+1. **以提升权限（管理员身份）**运行（ETW 采集需要管理员权限）：
    ```bat
    FrameDropTracer.exe
    ```

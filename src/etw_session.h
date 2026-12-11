@@ -57,6 +57,9 @@ public:
     // 非致命告警（provider 启用失败、时钟频率异常等），调用方在成功后读取展示。
     const std::string& warnings() const { return warnings_; }
 
+    // 最近一次启动失败的结构化描述（阶段 + 错误码）。
+    const std::string& lastError() const { return last_error_; }
+
     // 会话时钟频率（ticks/秒）。系统时间时钟 = 10,000,000（100ns）。
     // 供帧时间等按 PerfFreq 换算，避免硬编码 /10000 在 QPC 时钟下出错。
     uint64_t perfFreq() const { return perf_freq_; }
@@ -87,4 +90,5 @@ private:
     uint32_t last_stop_ms_ = 0;
     uint64_t perf_freq_ = 10000000;  // 默认系统时间 100ns
     std::string warnings_;
+    std::string last_error_;
 };

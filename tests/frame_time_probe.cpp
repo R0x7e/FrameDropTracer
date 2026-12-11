@@ -1,7 +1,6 @@
 // ft_probe.cpp - 用合成 DxgKrnl 事件验证帧时间配对 / 空闲重置 / PID 过滤
 //
-// Build: g++ -std=c++17 -Isrc tests/frame_time_probe.cpp src/frame_time.cpp src/writer.cpp \
-//            -o probe.exe -ltdh -ladvapi32
+// Build: g++ -std=c++17 -Isrc tests/frame_time_probe.cpp src/frame_time.cpp src/writer.cpp -o probe.exe -ltdh -ladvapi32
 //
 // 依据 provider 清单构造 171(PresentHistory_Start) 与 172(PresentHistory_Info)：
 //   hAdapter(ptr) Token(ptr) Model(u32) TokenSize(u32) TokenData(u64)
