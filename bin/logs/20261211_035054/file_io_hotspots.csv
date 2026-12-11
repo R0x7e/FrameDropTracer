@@ -1,0 +1,142 @@
+﻿elapsed_ms,wallclock,pid,process_name,file_path,read_bytes,write_bytes,event_count
+5609,2026-12-11 03:50:59.645,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json.tmp,0,29,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json,734156,0,33
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\input-menu-snapshot.json.tmp,0,677538,3
+10829,2026-12-11 03:51:04.865,24344,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\CodeBuddyExtension\Data\Public\auth\workbuddy-desktop.info,73728,0,9
+10829,2026-12-11 03:51:04.865,4,System,C:\\Users\admin\.workbuddy\app\session\Cache\Cache_Data\f_00009d,0,73728,1
+10829,2026-12-11 03:51:04.865,2084,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Cache\Cache_Data\f_00009d,0,69653,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\CodeBuddyExtension\Data\Public\auth\workbuddy-desktop.info,49152,0,6
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062884.lpgdki,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062839.y9nphx,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062818.72ckrl,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062864.kpryon,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062825.yobqxc,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062845.oigtky,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062871.y4gz95,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062833.3wy909,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json.tmp.19280.1796961062878.2gykx9,0,24757,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\CodeBuddyExtension\Data\Public\auth\.workbuddy-desktop.info.19280.7ea3ee1b-a3f3-436e-ad37-5d23d8b005ba.tmp,0,24043,2
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\Temp\kylin-plugin-cache-09da2170cb75f1f6.lock\lock.json,10787,10787,134
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\app-config.json,16384,0,2
+10829,2026-12-11 03:51:04.865,4,System,C:\\Users\admin\.workbuddy\app\app-config.json,0,4096,1
+10829,2026-12-11 03:51:04.865,4,System,C:\\Users\admin\.workbuddy\storage\skeleton\account-snapshot.json,0,4096,1
+10829,2026-12-11 03:51:04.865,4,System,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json,0,4096,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\Temp\installed-plugins-registry-09be01ee98f70b1f.lock\lock.json,1449,1449,18
+10829,2026-12-11 03:51:04.865,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\skeleton\account-snapshot.json.tmp,0,701,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\global\preferences.json.tmp,0,383,1
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\Temp\marketplace-mutation-efe56adf08640dec.lock\lock.json,161,161,2
+10829,2026-12-11 03:51:04.865,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\app-config.json.tmp,0,137,1
+16030,2026-12-11 03:51:10.066,4,System,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\input-menu-snapshot.json,0,602112,1
+16030,2026-12-11 03:51:10.066,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003915.ldb,77,55294,10
+16030,2026-12-11 03:51:10.066,4,System,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json,0,28672,1
+16030,2026-12-11 03:51:10.066,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003914.log,0,4096,1
+16030,2026-12-11 03:51:10.066,4,System,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json,0,4096,1
+16030,2026-12-11 03:51:10.066,4,System,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\global\preferences.json,0,4096,1
+16030,2026-12-11 03:51:10.066,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003914.log,0,177,3
+16030,2026-12-11 03:51:10.066,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json.tmp,0,29,1
+16030,2026-12-11 03:51:10.066,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json,29,0,1
+26427,2026-12-11 03:51:20.463,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json.tmp,0,41282,11
+26427,2026-12-11 03:51:20.463,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json,0,28672,1
+36821,2026-12-11 03:51:30.857,24288,steam.exe,D:\\Program Files (x86)\steam\userdata\1217998127\config\localconfig.vdf.async24288.tmp,0,114287,2
+57606,2026-12-11 03:51:51.642,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json.tmp,0,41282,11
+57606,2026-12-11 03:51:51.642,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json,0,28672,1
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\khivecomb\combdata.bak.tmp,400,61825024,7954
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\photo.dll,22069248,0,2711
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\photo.dll,0,11030528,6
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\photomultiview.dll,9273344,0,1143
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\known_marketplaces.json,4713938,0,38
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\photomultiview.dll,0,4632576,3
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\res.rcc,2727936,0,341
+1840097,2026-12-11 04:21:34.133,4,System,C:\\ProgramData\Huorong\AppStore\OpenFileExtension\openwithres_new\OpenExt.txt,0,2383872,4
+1840097,2026-12-11 04:21:34.133,5692,"",C:\\ProgramData\Huorong\AppStore\OpenFileExtension\openwithres_new\OpenExt.txt,1189284,1189284,2
+1840097,2026-12-11 04:21:34.133,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json.tmp,0,2204848,570
+1840097,2026-12-11 04:21:34.133,17996,HipsDaemon.exe,C:\\Windows\Temp\swapfs-388,983040,1195520,34
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\wpsoffice\202612111200_wps_15780.klog.tmp,2113542,0,66
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\render\202612111000_promecefpluginhost_16812.klog.tmp,2113542,0,66
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\browserapp\202612111000_wps_2004.klog.tmp,2113542,0,66
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\ksomisc\202612111200_ksomisc_22844.klog.tmp,2113542,0,66
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\ksomisc\202612111200_ksomisc_27404.klog.tmp,2113542,0,66
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\ksomisc\202612111200_ksomisc_27404.klog.tmp,1982464,0,17
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\browserapp\202612111000_wps_2004.klog.tmp,1982464,0,17
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\ksomisc\202612111200_ksomisc_22844.klog.tmp,1982464,0,17
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\wpsoffice\202612111200_wps_15780.klog.tmp,1982464,0,17
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\render\202612111000_promecefpluginhost_16812.klog.tmp,1949696,0,16
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\photo.bin2,627303,1258087,3
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\mui\html_edit\static\app-C-mI5A3b.js,959848,873832,7
+1840097,2026-12-11 04:21:34.133,5488,ScanSentinel.exe,C:\\ProgramData\ScanSentinel\activity.json,0,1691648,59
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\multiview.rcc,1654784,0,209
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\res.rcc,0,1359872,1
+1840097,2026-12-11 04:21:34.133,9632,"",C:\\ProgramData\Huorong\AppStore\OpenFileExtension\openwithres_new\OpenExt.txt,0,1189284,1
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\photomultiview.bin2,319829,643413,3
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_edit\static\app-C-mI5A3b.js,0,873832,5
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003918.ldb,245270,603016,50
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\multiview.rcc,0,823296,1
+1840097,2026-12-11 04:21:34.133,2716,StartMenuExperienceHost.exe,C:\\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\RulesEngine.dll,821248,0,43
+1840097,2026-12-11 04:21:34.133,15060,HrAppStoreAppOM.exe,C:\\Users\admin\AppData\Local\Huorong\AppStore\DisplayIcons\wpscloudsvr.exe.png,782336,1151,4
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003927.ldb,769,603506,37
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\download.7z.kdtmp,65536,515083,63
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\wpscloudsvr\202612111200_qing_21556.klog,524288,0,5
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\applistres.rcc,507904,0,67
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_edit\static\app-C-mI5A3b.js,446464,0,109
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\multiview_icons_svg.data,385024,0,52
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\plugins\known_marketplaces.json,0,380928,3
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\wpscloudsvr\202612111000_qing_7924.klog.tmp,370922,0,13
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\Tencent\yuanbao\Global\Logs\xcast_2026121112.xlog,0,368640,45
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\versionchange.rcc,368640,0,50
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_userpanel\js\chunk-vendors.js,0,342187,3
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\download.7z,327680,0,15
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\TuringShield\7c64d54f299b173e\552B76D6-16625EE2-BA52-4c3e-93AF-A5BA1E05662B,8,304824,222
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\TuringShield\7c64d54f299b173e\552B76D6-D54FF49C-85F5-49c3-A025-C21F974A5942,8,304824,222
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\skins\phantom\default.rcc,303104,0,42
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_appcenter\static\js\chunk-vendors.js,0,301285,3
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\multiview_icons_svg.data,294912,0,41
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\applistres.rcc,0,249856,1
+1840097,2026-12-11 04:21:34.133,14792,yuanbao.exe,C:\\Users\admin\AppData\Roaming\Tencent\yuanbao\Global\Logs\xcast_2026121112.xlog,0,235970,57
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\installed_plugins.json,222813,0,9
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\kccsdkbak\bak\mdbx.dat,0,217088,3
+1840097,2026-12-11 04:21:34.133,15720,wps.exe,C:\\Users\admin\AppData\Roaming\kingsoft\office6\kccsdkbak\bak\mdbx.dat,0,217088,3
+1840097,2026-12-11 04:21:34.133,784,svchost.exe,C:\\Windows\System32\SleepStudy\user-not-present-trace-2026-12-11-12-21-29.etl,131072,69632,7
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\multiview_icons_svg.data,0,188416,1
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\Tencent\WXWork\Log\WeComAgent\1688856742837212\agent.2026-12-11-12.log,0,188416,44
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\zh_CN\versionchange.rcc,0,180224,1
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_userpanel\js\chunk-vendors.js,180224,0,44
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_appcenter\static\js\chunk-vendors.js,159744,0,39
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\skins\phantom\default.rcc,0,147456,1
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\multiview_icons_svg.data,0,143360,1
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003921.log,0,137755,13
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003919.log,0,137646,9
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003923.log,0,137605,10
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003925.log,0,137598,9
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003916.log,0,137598,9
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003914.log,0,137233,10
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_appcenter\static\js\app.js,0,131008,2
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\known_marketplaces.json.tmp.19280.1796962499382.svyxhc,0,124051,1
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\known_marketplaces.json.tmp.19280.1796961299354.8yqa3v,0,124051,1
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\plugins\known_marketplaces.json.tmp.19280.1796961899378.wrt340,0,124051,1
+1840097,2026-12-11 04:21:34.133,24288,steam.exe,D:\\Program Files (x86)\steam\userdata\1217998127\config\localconfig.vdf.async24288.tmp,0,114287,2
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\wpscloudsvr\202612111000_qing_7924.klogz.tmpz,0,109932,158
+1840097,2026-12-11 04:21:34.133,19280,WorkBuddy-app.exe,C:\\Users\admin\AppData\Local\CodeBuddyExtension\Data\Public\auth\workbuddy-desktop.info,98304,0,12
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\default\photo.qm,0,96493,2
+1840097,2026-12-11 04:21:34.133,5692,"",C:\\ProgramData\Huorong\AppStore\LStoreSoftsCache\pacd.d-journal,8,94812,36
+1840097,2026-12-11 04:21:34.133,9632,"",C:\\ProgramData\Huorong\AppStore\LStoreSoftsCache\pacd.d-journal,8,90716,35
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\mui\html_edit\static\panel-CK0N41Zg.js,43684,46418,4
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\skins\phantom\theme.xml,0,88685,2
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\mui\html_edit\static\app-B4P7TiNw.css,42592,45872,4
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003924.ldb,26808,55493,11
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003920.ldb,26641,55326,11
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003926.ldb,26641,55326,11
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003922.ldb,26563,55248,11
+1840097,2026-12-11 04:21:34.133,24344,WorkBuddy-app.exe,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003917.ldb,26555,55240,11
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003921.log,0,77824,2
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003925.log,0,73728,1
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003919.log,0,73728,1
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003923.log,0,73728,1
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_appcenter\static\js\app.js,73728,0,18
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003916.log,0,73728,1
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\.workbuddy\app\session\Local Storage\leveldb\003914.log,0,73728,1
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Local\Temp\wps\photo_3.1.0.41654_3.1.0.41150_zucchini\Update.cfg,34628,37794,5
+1840097,2026-12-11 04:21:34.133,21556,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\khivecomb\combdata.bak.tmp-journal,64,71824,48
+1840097,2026-12-11 04:21:34.133,4,System,C:\\Users\admin\AppData\Roaming\kingsoft\wps\addons\pool\win-i386\photo_3.1.0.41654\mui\html_userpanel\img\member-fail.png,0,70649,2
+1840097,2026-12-11 04:21:34.133,14216,"",C:\\Users\admin\AppData\Local\Packages\microsoft.windowscommunicationsapps_8wekyb3d8bbwe\LocalState\HxCommAlwaysOnLog.etl,0,65536,1
+1840097,2026-12-11 04:21:34.133,17996,HipsDaemon.exe,C:\\Users\admin\AppData\Local\Temp\__PSScriptPolicyTest_hp2rve44.cqm.ps1,65536,0,1
+1840097,2026-12-11 04:21:34.133,9224,"",C:\\Users\admin\AppData\Roaming\kingsoft\office6\log\render\202612111200_promecefpluginhost_9224.klog,65536,0,2

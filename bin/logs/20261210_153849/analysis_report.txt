@@ -1,0 +1,57 @@
+========================================================================
+FrameDropTracer 分析报告
+数据目录: bin/logs/20261210_153849
+========================================================================
+
+## 数据质量提示
+  [!] file_io_hotspots.csv 为空：文件级 IO 事件未落盘（检查管理员权限与事件字段适配，见 etw_diag_fileio.txt）
+  [!] 离群帧过于密集（原合并窗口覆盖 90% 采集时长），已改为只分析最严重的 12 个离群帧（各取 ±1s 邻域）；此类数据通常意味着采样进程混杂或呈现流未按进程隔离
+
+## 总体概况
+  有效帧数: 47351   平均帧时间: 62.82ms   中位数: 7.18ms   最差: 999.8ms
+  >20ms 的帧: 14681（31.0%）
+  卡顿窗口数: 12   窗口覆盖: 4%
+  前台进程采样 Top3: firefox.exe(569), Weixin.exe(26), FrameDropTracer.exe(9)
+
+## 帧时间按进程（Top 10，按帧数）
+  进程                             帧数       中位数       P95        最差      离群帧
+  firefox.exe                 20079      7.0ms    125.6ms    994.4ms    14.0%
+  ScanSentinel.exe             3115     33.7ms    413.6ms    954.2ms    21.4%
+  msedgewebview2.exe           1252    527.0ms    541.1ms    553.5ms     0.0%
+  TextInputHost.exe            1114     89.7ms    609.4ms    985.0ms    15.0%
+  explorer.exe                  976     88.6ms    690.4ms    993.7ms    20.9%
+  Weixin.exe                    575     15.0ms    372.0ms    917.6ms    24.7%
+  firefox.exe                   454     55.5ms    762.1ms    979.1ms    27.5%
+  dwm.exe                       305     48.6ms    479.4ms    993.4ms    20.7%
+  firefox.exe                   250     48.7ms    626.3ms    909.6ms    29.2%
+  WorkBuddy-app.exe             243      7.0ms     75.5ms    861.0ms    10.7%
+
+## 根因结论
+  [复合/待定（需结合逐窗口明细人工判断）] 12/12 个窗口（100%）
+
+  >>> 主要根因：复合/待定（需结合逐窗口明细人工判断）
+
+## 嫌疑进程排行（卡顿期 vs 正常期 对比）
+  进程                                卡顿期IO        正常期IO    卡顿CPU%    正常CPU%      IO倍率
+  firefox.exe                     2.3MB/s      1.2MB/s      6.8%      7.9%     1.94x
+  GWCtlSrv.exe                    1.8MB/s      0.4MB/s      6.0%      4.8%     4.36x  <-- 嫌疑
+  firefox.exe                     1.5MB/s      1.0MB/s      5.8%      6.2%     1.45x
+  firefox.exe                     1.3MB/s      1.5MB/s      6.9%      9.6%     0.81x
+  svchost.exe                     0.9MB/s      0.1MB/s      0.0%      3.1%    14.11x
+  Weixin.exe                      0.7MB/s      0.4MB/s     12.7%      9.5%     1.62x
+  firefox.exe                     0.6MB/s      0.8MB/s      6.4%      9.4%     0.79x
+  firefox.exe                     0.6MB/s      0.0MB/s      3.1%      1.1%    19.20x
+  WeChatAppEx.exe                 0.5MB/s      0.6MB/s      0.0%      0.7%     0.85x
+  WeChatAppEx.exe                 0.5MB/s      0.7MB/s      3.0%      0.5%     0.78x
+
+## 磁盘队列长度（卡顿期峰值 vs 正常期峰值）
+  计数器                       卡顿期峰值      正常期峰值
+  disk0_queue_len            1.00       1.00
+  disk1_queue_len            1.00       2.00
+
+## 散热/频率（卡顿期 vs 正常期）
+  cpu_perf_pct  卡顿期最低: 151%  正常期均值: 164%  (差值 13)
+  gpu_temp_c    卡顿期峰值: 44°C
+  gpu_clock_mhz 卡顿期最低: 72MHz
+
+========================================================================

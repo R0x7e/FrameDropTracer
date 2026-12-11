@@ -1,0 +1,8 @@
+﻿elapsed_ms,wallclock,pid,process_name,file_path,read_bytes,write_bytes,event_count
+5534,2026-12-11 05:06:16.689,4,System,C:\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json,0,4096,1
+5534,2026-12-11 05:06:16.689,19280,WorkBuddy-app.exe,C:\Users\admin\.workbuddy\storage\user-ade61c37-7045-4011-aa4b-1c523f34e6b0-personal\scoped\c7389fe09fa872c0\buddy-app.json.tmp,0,29,1
+10742,2026-12-11 05:06:21.896,27512,QwenWorkCN.exe,C:\Users\admin\AppData\Roaming\QwenWorkCN\data\model-catalog\chat-modes-v2\.79c5a5d8138df65e8f6f9993fcc06dd2a52e5c3a5a9a4814cadd0ccbf217505e.5fee0055-b1ed-425d-aa19-c012fa7daf7a.tmp,0,64088,2
+10742,2026-12-11 05:06:21.896,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json.tmp,0,35021,9
+10742,2026-12-11 05:06:21.896,5488,ScanSentinel.exe,C:\ProgramData\ScanSentinel\activity.json,0,28672,1
+10742,2026-12-11 05:06:21.896,27512,QwenWorkCN.exe,C:\Users\admin\AppData\Roaming\QwenWorkCN\data\dns-cache\dns-cache.json.tmp.27512.1796965584770,0,4782,2
+31553,2026-12-11 05:06:42.708,25448,conhost.exe,C:\Windows\Media\Windows Foreground.wav,382860,0,2

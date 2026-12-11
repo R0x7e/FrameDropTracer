@@ -1,0 +1,3 @@
+D:/project/FrameDropTracer/build/CMakeFiles/FrameDropTracer.dir
+D:/project/FrameDropTracer/build/CMakeFiles/edit_cache.dir
+D:/project/FrameDropTracer/build/CMakeFiles/rebuild_cache.dir

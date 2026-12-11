@@ -1,0 +1,4 @@
+[KernelFile] id=10 ver=0 task=10 opcode=0 taskName=NameCreate opcodeName=áo  props=FileKey,FileName -> kind=Name nameProp=FileName sizeProp=IoSize objProp=FileKey
+[KernelFile] id=15 ver=1 task=15 opcode=0 taskName=Read opcodeName=áo  props=ByteOffset,Irp,FileObject,FileKey,IssuingThreadId,IOSize,IOFlags,ExtraFlags -> kind=Read sizeProp=IOSize objProp=FileKey
+[KernelFile] id=16 ver=1 task=16 opcode=0 taskName=Write opcodeName=áo  props=ByteOffset,Irp,FileObject,FileKey,IssuingThreadId,IOSize,IOFlags,ExtraFlags -> kind=Write sizeProp=IOSize objProp=FileKey
+[KernelFile] id=11 ver=0 task=11 opcode=0 taskName=NameDelete opcodeName=áo  props=FileKey,FileName -> kind=Name nameProp=FileName sizeProp=IoSize objProp=FileKey

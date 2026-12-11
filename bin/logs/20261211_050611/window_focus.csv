@@ -1,0 +1,33 @@
+﻿elapsed_ms,wallclock,fg_pid,fg_process,fg_title,fullscreen,dwm_composed,screen_width,screen_height,refresh_rate
+1396,2026-12-11 05:06:12.551,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+2437,2026-12-11 05:06:13.591,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+3474,2026-12-11 05:06:14.629,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+4515,2026-12-11 05:06:15.669,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+5552,2026-12-11 05:06:16.706,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+6602,2026-12-11 05:06:17.757,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+7641,2026-12-11 05:06:18.795,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+8684,2026-12-11 05:06:19.839,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+9724,2026-12-11 05:06:20.878,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+10767,2026-12-11 05:06:21.921,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+11806,2026-12-11 05:06:22.960,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+12852,2026-12-11 05:06:24.006,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+13891,2026-12-11 05:06:25.045,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+14937,2026-12-11 05:06:26.091,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+15974,2026-12-11 05:06:27.128,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+17018,2026-12-11 05:06:28.172,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+18055,2026-12-11 05:06:29.209,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+19097,2026-12-11 05:06:30.252,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+20136,2026-12-11 05:06:31.290,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+21176,2026-12-11 05:06:32.331,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+22213,2026-12-11 05:06:33.367,24344,WorkBuddy-app.exe,WorkBuddy,0,1,2560,1440,144
+23252,2026-12-11 05:06:34.407,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+24290,2026-12-11 05:06:35.444,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+25334,2026-12-11 05:06:36.488,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+26369,2026-12-11 05:06:37.523,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+27419,2026-12-11 05:06:38.574,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+28455,2026-12-11 05:06:39.610,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+29497,2026-12-11 05:06:40.651,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+30533,2026-12-11 05:06:41.688,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+31576,2026-12-11 05:06:42.730,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+32612,2026-12-11 05:06:43.766,28632,cmd.exe,管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144
+33654,2026-12-11 05:06:44.809,28632,cmd.exe,选择 管理员: 命令提示符 - .\bin\FrameDropTracer.exe  --duration 60 --interval 500 --top 12,0,1,2560,1440,144

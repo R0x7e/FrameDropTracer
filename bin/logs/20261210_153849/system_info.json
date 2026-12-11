@@ -1,0 +1,13 @@
+{
+  "os_caption": "Microsoft Windows 10 专业版",
+  "os_version": "10.0.19045",
+  "os_build": "19045",
+  "cpu_name": "Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz",
+  "cpu_cores": "4",
+  "cpu_logical": "8",
+  "cpu_max_mhz": "2496",
+  "total_ram_bytes": "68581314560",
+  "computer_model": "LENOVO 82AV",
+  "gpus": [{"name":"NVIDIA GeForce GTX 1650","driver_version":"30.0.14.7219","adapter_ram":"-1048576"}, {"name":"Intel(R) UHD Graphics","driver_version":"27.20.100.9664","adapter_ram":"1073741824"}],
+  "disks": [{"model":"Colorful CN600 1TB PRO","media_type":"UNKNOWN(Fixed hard disk media)","size_bytes":"1024203640320","interface_type":"SCSI"}, {"model":"SAMSUNG MZVLB512HBJQ-000L2","media_type":"UNKNOWN(Fixed hard disk media)","size_bytes":"512105932800","interface_type":"SCSI"}]
+}
